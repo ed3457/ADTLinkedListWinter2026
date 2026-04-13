@@ -19,6 +19,8 @@ public:
 	bool exists(int element); 
 	int  firstIndexOf(int element);
 
+	int sum(); 
+
 	void insertAtStart(int element); 
 	void insertAtEnd(int element);
 	void insertAtIndex(int element, int index);
@@ -28,6 +30,10 @@ public:
 	void deleteAtIndex(int index);
 
 	void clear(); 
+
+	LinkedList();
+
+	~LinkedList();
 
 };
 
