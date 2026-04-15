@@ -2,10 +2,21 @@
 //
 
 #include <iostream>
+#include "LinkedList.h"
+using namespace std; 
 
 int main()
 {
-    std::cout << "Hello World!\n";
+	LinkedList* list1 = new LinkedList();
+
+	list1->insertAtStart(1);
+	list1->insertAtStart(3);
+	list1->insertAtStart(5);
+
+	list1->printList();
+
+	cout<<list1->sum()<<endl;
+
 }
 
 // Run program: Ctrl + F5 or Debug > Start Without Debugging menu

@@ -50,3 +50,44 @@ int LinkedList::firstIndexOf(int element)
 
     return -1;
 }
+
+int LinkedList::sum()
+{
+    node* temp = head;
+    int sum = 0;
+    while (temp != NULL)
+    {
+        sum = sum + temp->info;
+        temp = temp->link;
+       
+    }
+
+    return sum;
+}
+
+void LinkedList::insertAtStart(int element)
+{
+    // step 1: create a new node 
+
+    node* newNode = new node();
+    newNode->info = element;
+    newNode->link = NULL;
+
+    // step 2: 
+    newNode->link = head;
+
+    // step 3:
+
+    head = newNode;
+    // step 4: 
+
+    count++;
+
+}
+
+LinkedList::LinkedList()
+{
+
+    head = NULL;
+    count = 0;
+}
