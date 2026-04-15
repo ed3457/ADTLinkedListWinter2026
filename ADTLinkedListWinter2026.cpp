@@ -13,9 +13,13 @@ int main()
 	list1->insertAtStart(3);
 	list1->insertAtStart(5);
 
+	list1->insertAtEnd(100);
+
+	list1->insertAtIndex(60, 3); 
+
 	list1->printList();
 
-	cout<<list1->sum()<<endl;
+	//cout<<list1->sum()<<endl;
 
 }
 

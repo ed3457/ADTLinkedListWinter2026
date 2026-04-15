@@ -85,6 +85,62 @@ void LinkedList::insertAtStart(int element)
 
 }
 
+void LinkedList::insertAtEnd(int element)
+{
+    // Step 1: 
+    node* newNode = new node();
+    newNode->info = element;
+    newNode->link = NULL;
+
+    // step 2: 
+    node* temp = head;
+    while (temp->link != NULL)
+    {
+        
+        temp = temp->link;
+    }
+
+    // step 3: 
+
+    temp->link = newNode;
+
+    // step 4: 
+    count++;
+}
+
+void LinkedList::insertAtIndex(int element, int index)
+{
+    // step 0: Validation 
+    if (index >= count )
+        throw 0; 
+    if (index == 0)
+    {
+        insertAtStart(element);
+        return; 
+    }
+    // Step 1: 
+    node* newNode = new node();
+    newNode->info = element;
+    newNode->link = NULL;
+
+    // step 2: 
+    node* temp = head;
+    int ctr = 0;
+    while (temp->link != NULL && ctr!=index-1)
+    {
+
+        temp = temp->link;
+        ctr++;
+    }
+
+    // step 3: 
+    newNode->link = temp->link; 
+    temp->link = newNode;
+
+    // step 4: 
+    count++;
+}
+
 LinkedList::LinkedList()
 {
 

@@ -22,8 +22,8 @@ public:
 	int sum(); 
 
 	void insertAtStart(int element); 
-	//void insertAtEnd(int element);
-	//void insertAtIndex(int element, int index);
+	void insertAtEnd(int element);
+	void insertAtIndex(int element, int index);
 	//void deleteStart(); 
 	//void deleteAtEnd();
 	//void deleteAtIndex(int index);
